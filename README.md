@@ -1,5 +1,12 @@
-# ðŸ'« Tentang Saya:
-### Tentang Saya ðŸš€<br><br>* ðŸ'‹ **Hai, saya Kiya** â€” seorang Mahasiswa Informatika yang sangat tertarik dengan persimpangan antara logika dan desain visual.<br>* ðŸ'» Saat ini saya sedang menguasai **HTML** & **CSS** untuk membangun antarmuka front-end yang indah dan fungsional.<br>* âœ¨ Tujuan utama saya adalah menjadi pengembang yang menghargai **kode bersih** dan **desain piksel sempurna.**<br>* ðŸ“¸ Saat tidak sedang membuat kode, Anda akan menemukan saya di balik lensa, mengabadikan cahaya dan momen (Fotografi Jalanan/Lanskap).<br>* ðŸ“« Cara menghubungi saya:
+👋 **Hi, I'm Kiya** — an Informatics Student passionate about the intersection of logic and visual design.<br>
+💻 I'm currently mastering **HTML** & **CSS** to build beautiful, functional front-end interfaces.<br>
+✨ I believe well-structured code is the foundation of web art, directly inspired by composing a perfect shot in my photography.<br>
+🚀 Eagerly planning to dive into **JavaScript** and modern front-end frameworks next!<br>
+🛠️ My go-to tools are VS Code for writing clean code and Adobe Lightroom for perfecting visual aesthetics.<br>
+💡 My ultimate goal is to become a developer who values **clean code** and **pixel-perfect design.**<br>
+🤝 Always open to connecting with fellow learners and collaborating on beginner-friendly projects!<br>
+📸 When I'm not coding, you'll find me behind the lens, capturing light and moments (Street/Landscape Photography).<br>
+📫 How to reach me: 
 
 
 ## ðŸŒ Sosial:
